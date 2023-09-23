@@ -1,4 +1,0 @@
-Django Registration and Login System
-Project Overview
-
-The Django Registration and Login System is a web application developed using the acclaimed Django framework and Bootstrap for the frontend. The project's primary goal is to provide an opportunity for skill development with Django while delivering a robust registration and login system. This versatile mini-application is designed for seamless integration into larger projects that necessitate user authentication and management.
