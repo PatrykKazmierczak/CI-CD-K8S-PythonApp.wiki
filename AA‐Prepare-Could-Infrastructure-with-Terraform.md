@@ -1,1 +1,0 @@
-Prepare Could Infrastructure with Terraform 
