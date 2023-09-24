@@ -15,28 +15,38 @@ This guide explains how to send Docker images with specific tags (`0.0.1`, `0.0.
 
    Before you can push images to Docker Hub, make sure you are logged in to your Docker Hub account using the following command. You will be prompted to enter your Docker Hub username and password:
 
-   ```bash
-   docker login
-## Push the Images
+
+2. **Push the Images**
 
 To push each of your tagged images to Docker Hub, you can use the `docker push` command. Replace `your-docker-hub-username` with your actual Docker Hub username.
 
 - For `0.0.1`:
 
-  ```bash
+  ```
   docker push patronix9345/web-app:0.0.1
+  ```
 
 - For `0.0.2`:
 
-  ```bash
+  ```
   docker push patronix9345/web-app:0.0.2
+  ```
 
 - For `0.0.3`:
 
-  ```bash
+  ```
   docker push patronix9345/web-app:0.0.3
+  ```
 
-## Tag image and push to Docker Hub using Windows CMD:
+3. **Wait for the Push to Complete**
+
+The `docker push` command will upload each image to Docker Hub. Depending on the size of the image and your internet connection, this may take some time. Once the push is complete for each image, you'll see a message indicating that the image has been pushed successfully.
+
+4. **Verify on Docker Hub**
+
+You can visit Docker Hub in your web browser and navigate to your Docker Hub account to verify that the images with the tags `0.0.1`, `0.0.2`, and `0.0.3` are available in the `patronix9345/web-app` repository.
+
+5. **Tag image and push to Docker Hub using Windows CMD:**
 
 ![image](https://github.com/PatrykKazmierczak/Monitoring-and-Continuous-Integration-with-Kubernetes/assets/46955522/181b9cef-1642-4da4-a228-d275f414b872)
 
