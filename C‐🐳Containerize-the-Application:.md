@@ -46,6 +46,9 @@ The `docker push` command will upload each image to Docker Hub. Depending on the
 
 You can visit Docker Hub in your web browser and navigate to your Docker Hub account to verify that the images with the tags `0.0.1`, `0.0.2`, and `0.0.3` are available in the `patronix9345/web-app` repository.
 
+![image](https://github.com/PatrykKazmierczak/Monitoring-and-Continuous-Integration-with-Kubernetes/assets/46955522/9d5d90e4-0472-4ed9-8d4a-3e74770664c9)
+
+
 5. **Tag image and push to Docker Hub using Windows CMD:**
 
 ![image](https://github.com/PatrykKazmierczak/Monitoring-and-Continuous-Integration-with-Kubernetes/assets/46955522/181b9cef-1642-4da4-a228-d275f414b872)
