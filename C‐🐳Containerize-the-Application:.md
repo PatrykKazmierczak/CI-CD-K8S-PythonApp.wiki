@@ -25,3 +25,7 @@ To push each of your tagged images to Docker Hub, you can use the `docker push` 
 
   ```bash
   docker push patronix9345/web-app:0.0.1
+## Tag image and push to Docker Hub using commandline:
+
+![image](https://github.com/PatrykKazmierczak/Monitoring-and-Continuous-Integration-with-Kubernetes/assets/46955522/181b9cef-1642-4da4-a228-d275f414b872)
+
