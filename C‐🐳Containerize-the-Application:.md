@@ -1,1 +1,27 @@
-🐳 Containerize the Application:
+# Sending Docker Images to Docker Hub
+
+## Overview
+
+This guide explains how to send Docker images with specific tags (`0.0.1`, `0.0.2`, and `0.0.3`) for the repository `patronix9345/web-app` to Docker Hub. Follow these steps to share your Docker images with others using Docker Hub.
+
+## Prerequisites
+
+- Docker installed on your local machine.
+- A Docker Hub account. If you don't have one, you can create it at [Docker Hub](https://hub.docker.com/).
+
+## Steps
+
+1. **Log in to Docker Hub**
+
+   Before you can push images to Docker Hub, make sure you are logged in to your Docker Hub account using the following command. You will be prompted to enter your Docker Hub username and password:
+
+   ```bash
+   docker login
+## Push the Images
+
+To push each of your tagged images to Docker Hub, you can use the `docker push` command. Replace `your-docker-hub-username` with your actual Docker Hub username.
+
+- For `0.0.1`:
+
+  ```bash
+  docker push patronix9345/web-app:0.0.1
