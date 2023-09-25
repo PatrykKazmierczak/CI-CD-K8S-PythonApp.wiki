@@ -10,4 +10,26 @@ This Docker Compose configuration sets up three services, with a primary focus o
 
 This Docker Compose file simplifies the process of creating a development environment tailored for monitoring and visualization with Prometheus and Grafana.
 
+# Sample Prometheus Configuration (`prometheus.yml`)
+# This assumes that your Prometheus instance can access this application on localhost:8080
+
+```yaml
+global:
+  scrape_interval:     15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'django-app'
+    metrics_path: '/metrics'
+    scrape_interval: 1s
+    static_configs:
+      - targets: ['192.168.100.3:8000'] # Replace with the IP and port of your Django application
+
+  - job_name: 'other-app'
+    metrics_path: '/metrics'
+    scrape_interval: 15s
+    static_configs:
+      - targets: ['192.168.100.3:9182'] # Replace with the address where your other application is running
+
+
 
