@@ -1,4 +1,4 @@
-**Docker Compose Configuration for Prometheus and Grafana Monitoring Tools**
+# Docker Compose Configuration for Prometheus and Grafana Monitoring Tools
 
 This Docker Compose configuration sets up three services, with a primary focus on Prometheus and Grafana as our monitoring tools:
 
@@ -9,4 +9,5 @@ This Docker Compose configuration sets up three services, with a primary focus o
 3. **grafana**: Our Grafana service uses the official Grafana image and serves as a powerful visualization and dashboarding tool. It maps port 3000 inside the container to port 3000 on the host, enabling access to the Grafana user interface. To preserve Grafana's data and configuration, a volume is mounted from `./data/grafana` to `/var/lib/grafana` within the container. Additionally, this service has a dependency on the `prometheus` service, ensuring that Prometheus is initiated before Grafana, facilitating seamless integration between data collection and visualization.
 
 This Docker Compose file simplifies the process of creating a development environment tailored for monitoring and visualization with Prometheus and Grafana.
+
 
