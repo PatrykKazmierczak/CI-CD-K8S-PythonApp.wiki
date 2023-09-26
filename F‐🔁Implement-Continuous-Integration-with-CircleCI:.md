@@ -23,3 +23,6 @@
 5. **Check the Visibility of circleci/config.yaml in Your GitHub Repository**
 
    Lastly, confirm that the `circleci/config.yaml` file is visible and accessible within your GitHub repository. This file is essential for CircleCI to execute your pipeline correctly.
+
+![image](https://github.com/PatrykKazmierczak/Monitoring-and-Continuous-Integration-with-Kubernetes/assets/46955522/b2bbb6c9-392f-4c74-9a1e-455ee8b1ad5c)
+
